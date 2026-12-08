@@ -6,7 +6,7 @@ so the daily workflow never breaks the cards.
 import json, os, sys, urllib.request
 from pathlib import Path
 
-USER = os.environ.get("PROFILE_USER", "mfarhanabid21987-cyber")
+USER = os.environ.get("PROFILE_USER", "mfarhan-abid")
 OUT = Path(__file__).resolve().parent.parent / "data" / "contributions.json"
 QUERY = """query($login:String!){user(login:$login){
   contributionsCollection{contributionCalendar{totalContributions
