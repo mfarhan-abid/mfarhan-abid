@@ -125,7 +125,7 @@ A time-travel key-value store in C++17: every change is a new immutable version,
 ## 🤝 Connect
 
 <p align="center">
-  <a href="mailto:mfarhanabid21987@gmail.com"><img src="https://img.shields.io/badge/Gmail-mfarhanabid21987%40gmail.com-7dd3fc?style=for-the-badge&logo=gmail&logoColor=2e3440&labelColor=7dd3fc&color=2e3440" alt="Email Farhan"/></a>
+  <a href="mailto:mfarhannabid@gmail.com"><img src="https://img.shields.io/badge/Gmail-mfarhannabid%40gmail.com-7dd3fc?style=for-the-badge&logo=gmail&logoColor=2e3440&labelColor=7dd3fc&color=2e3440" alt="Email Farhan"/></a>
 </p>
 
 <!-- Footer -->
