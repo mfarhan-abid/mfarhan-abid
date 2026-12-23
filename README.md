@@ -43,8 +43,8 @@ const farhan = {
 
 <p align="center">
   <a href="https://github.com/mfarhan-abid?tab=repositories"><img src="./cards/tile-build.svg" width="32.5%" alt="BUILD: FLAMEPRINT, ChronoDB, Stack Smash Lab"/></a>
-  <a href="https://github.com/mfarhan-abid/flameprint-nasa-project"><img src="./cards/tile-hack.svg" width="32.5%" alt="HACK: NASA Space Apps 2026, YE Digital Hackathon 2026"/></a>
-  <a href="https://github.com/mfarhan-abid/coal-final-project"><img src="./cards/tile-learn.svg" width="32.5%" alt="LEARN: FAST-NUCES CS, AI engineering, cybersecurity"/></a>
+  <a href="https://github.com/mfarhan-abid/flameprint"><img src="./cards/tile-hack.svg" width="32.5%" alt="HACK: NASA Space Apps 2026, YE Digital Hackathon 2026"/></a>
+  <a href="https://github.com/mfarhan-abid/stack-smash-lab"><img src="./cards/tile-learn.svg" width="32.5%" alt="LEARN: FAST-NUCES CS, AI engineering, cybersecurity"/></a>
 </p>
 
 ## 🚀 Featured Projects
@@ -53,8 +53,8 @@ const farhan = {
 
 Fire-safety insights for space habitats from NASA microgravity combustion data, built for NASA Space Apps Challenge 2026.
 
-<a href="https://github.com/mfarhan-abid/flameprint-nasa-project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mfarhan-abid&repo=flameprint-nasa-project&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" alt="FLAMEPRINT repo card"/>
+<a href="https://github.com/mfarhan-abid/flameprint">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mfarhan-abid&repo=flameprint&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" alt="FLAMEPRINT repo card"/>
 </a>
 
 | Layer | Technology |
@@ -65,14 +65,14 @@ Fire-safety insights for space habitats from NASA microgravity combustion data, 
 | AI | Groq API |
 | Infra | Docker Compose, Render |
 
-[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=2e3440&labelColor=7dd3fc&color=2e3440)](https://github.com/mfarhan-abid/flameprint-nasa-project)
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=2e3440&labelColor=7dd3fc&color=2e3440)](https://github.com/mfarhan-abid/flameprint)
 
 ### ⏳ ChronoDB
 
 A time-travel key-value store in C++17: every change is a new immutable version, shared through a persistent AVL tree.
 
-<a href="https://github.com/mfarhan-abid/DSA-FINAL-PROJECT-CHRONODB">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mfarhan-abid&repo=DSA-FINAL-PROJECT-CHRONODB&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" alt="ChronoDB repo card"/>
+<a href="https://github.com/mfarhan-abid/chronodb">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mfarhan-abid&repo=chronodb&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" alt="ChronoDB repo card"/>
 </a>
 
 | Layer | Technology |
@@ -82,7 +82,7 @@ A time-travel key-value store in C++17: every change is a new immutable version,
 | GUI | Dear ImGui, GLFW, OpenGL |
 | Build & tests | CMake, Ninja, CTest |
 
-[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=2e3440&labelColor=7dd3fc&color=2e3440)](https://github.com/mfarhan-abid/DSA-FINAL-PROJECT-CHRONODB)
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=2e3440&labelColor=7dd3fc&color=2e3440)](https://github.com/mfarhan-abid/chronodb)
 
 ## 🛠️ Tech Stack
 
