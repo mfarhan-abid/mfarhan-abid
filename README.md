@@ -114,7 +114,7 @@ A time-travel key-value store in C++17: every change is a new immutable version,
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mfarhan-abid&show_icons=true&include_all_commits=true&count_private=true&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" height="170" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=mfarhan-abid&show_icons=true&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" height="170" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mfarhan-abid&layout=compact&theme=nord&title_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" height="170" alt="Top languages"/>
 </p>
 
