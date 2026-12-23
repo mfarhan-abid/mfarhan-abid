@@ -122,14 +122,6 @@ A time-travel key-value store in C++17: every change is a new immutable version,
   <img src="https://streak-stats.demolab.com?user=mfarhan-abid&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=7dd3fc&currStreakNum=eceff4&sideNums=eceff4&dates=d8dee9" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mfarhan-abid&theme=nord&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mfarhan-abid&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=eceff4&area=true&area_color=7dd3fc&hide_border=false&border_color=7dd3fc" width="100%" alt="Contribution activity graph"/>
-</p>
-
 ## 🤝 Connect
 
 <p align="center">
