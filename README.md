@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mfarhan-abid&label=Profile%20views&color=7dd3fc&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/mfarhan-abid?tab=followers"><img src="https://img.shields.io/github/followers/mfarhan-abid?label=Followers&style=for-the-badge&color=7dd3fc&labelColor=2e3440" alt="Followers"/></a>
+  <a href="https://github.com/mfarhan-abid?tab=followers"><img src="./cards/badge-followers.svg" alt="Followers"/></a>
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@ const farhan = {
 Fire-safety insights for space habitats from NASA microgravity combustion data, built for NASA Space Apps Challenge 2026.
 
 <a href="https://github.com/mfarhan-abid/flameprint">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mfarhan-abid&repo=flameprint&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" alt="FLAMEPRINT repo card"/>
+  <img src="./cards/repo-flameprint.svg" alt="FLAMEPRINT repo card"/>
 </a>
 
 | Layer | Technology |
@@ -65,14 +65,14 @@ Fire-safety insights for space habitats from NASA microgravity combustion data, 
 | AI | Groq API |
 | Infra | Docker Compose, Render |
 
-[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=2e3440&labelColor=7dd3fc&color=2e3440)](https://github.com/mfarhan-abid/flameprint)
+[![Code](./cards/badge-code.svg)](https://github.com/mfarhan-abid/flameprint)
 
 ### ⏳ ChronoDB
 
 A time-travel key-value store in C++17: every change is a new immutable version, shared through a persistent AVL tree.
 
 <a href="https://github.com/mfarhan-abid/chronodb">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mfarhan-abid&repo=chronodb&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" alt="ChronoDB repo card"/>
+  <img src="./cards/repo-chronodb.svg" alt="ChronoDB repo card"/>
 </a>
 
 | Layer | Technology |
@@ -82,7 +82,7 @@ A time-travel key-value store in C++17: every change is a new immutable version,
 | GUI | Dear ImGui, GLFW, OpenGL |
 | Build & tests | CMake, Ninja, CTest |
 
-[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=2e3440&labelColor=7dd3fc&color=2e3440)](https://github.com/mfarhan-abid/chronodb)
+[![Code](./cards/badge-code.svg)](https://github.com/mfarhan-abid/chronodb)
 
 ## 🛠️ Tech Stack
 
@@ -114,8 +114,8 @@ A time-travel key-value store in C++17: every change is a new immutable version,
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mfarhan-abid&show_icons=true&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" height="170" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mfarhan-abid&layout=compact&theme=nord&title_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc" height="170" alt="Top languages"/>
+  <img src="./cards/stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="./cards/languages.svg" width="49%" alt="Top languages"/>
 </p>
 
 <p align="center">
@@ -125,7 +125,7 @@ A time-travel key-value store in C++17: every change is a new immutable version,
 ## 🤝 Connect
 
 <p align="center">
-  <a href="mailto:mfarhannabid@gmail.com"><img src="https://img.shields.io/badge/Gmail-mfarhannabid%40gmail.com-7dd3fc?style=for-the-badge&logo=gmail&logoColor=2e3440&labelColor=7dd3fc&color=2e3440" alt="Email Farhan"/></a>
+  <a href="mailto:mfarhannabid@gmail.com"><img src="./cards/badge-gmail.svg" alt="Email Farhan"/></a>
 </p>
 
 <!-- Footer -->

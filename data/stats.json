@@ -1,0 +1,52 @@
+{
+ "followers": 0,
+ "stars": 0,
+ "commits": 63,
+ "prs": 0,
+ "issues": 51,
+ "repos": 5,
+ "languages": {
+  "TypeScript": 486552,
+  "C++": 447927,
+  "Python": 157557,
+  "HTML": 100571,
+  "Assembly": 40721,
+  "CSS": 21241,
+  "CMake": 4616,
+  "PowerShell": 1459,
+  "Shell": 794,
+  "JavaScript": 605
+ },
+ "projects": {
+  "chronodb": {
+   "description": "Time-travel key-value store in C++17: persistent AVL tree, Merkle integrity seals and a Dear ImGui desktop interface.",
+   "language": "C++",
+   "stars": 0,
+   "forks": 0
+  },
+  "fast-nuces-cs-semester-3": {
+   "description": "FAST-NUCES BS CS semester 3 study material: DSA in C++, COAL (x86 assembly), Discrete Structures and Linear Algebra notes, code and practice.",
+   "language": "HTML",
+   "stars": 0,
+   "forks": 0
+  },
+  "flameprint": {
+   "description": "Fire-safety insights for space habitats from NASA microgravity combustion data. NASA Space Apps Challenge 2026.",
+   "language": "TypeScript",
+   "stars": 0,
+   "forks": 0
+  },
+  "mfarhan-abid": {
+   "description": "Profile README with animated SVG cards, refreshed daily",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0
+  },
+  "stack-smash-lab": {
+   "description": "Buffer overflow and stack canary simulator in x86 assembly (MASM + Irvine32), with a guided demo and hijack challenge.",
+   "language": "Assembly",
+   "stars": 0,
+   "forks": 0
+  }
+ }
+}

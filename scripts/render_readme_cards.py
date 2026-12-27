@@ -9,7 +9,7 @@ a prefers-reduced-motion rule shows the finished state without motion.
 
 Needs: fonttools, brotli.
 """
-import base64, datetime as dt, html, io, json, os
+import base64, datetime as dt, html, io, json, os, textwrap
 from collections import OrderedDict
 from pathlib import Path
 
@@ -67,8 +67,8 @@ def font_face(key, chars):
 class Card:
     """Collects SVG elements and the characters each font must carry."""
 
-    def __init__(self, w, h, title):
-        self.w, self.h, self.title = w, h, title
+    def __init__(self, w, h, title, rx=14):
+        self.w, self.h, self.title, self.rx = w, h, title, rx
         self.parts = []
         self.chars = {k: set() for k in FONT_FILES}
         self.css = []
@@ -96,7 +96,7 @@ class Card:
             f'viewBox="0 0 {self.w} {self.h}" role="img" aria-label="{html.escape(self.title)}">'
             f"<title>{html.escape(self.title)}</title>"
             f"<style>{faces}{motion}{reduce}</style>"
-            f'<rect x="0.5" y="0.5" width="{self.w-1}" height="{self.h-1}" rx="14" fill="{BG}" stroke="{ACCENT}" stroke-opacity="0.45"/>'
+            f'<rect x="0.5" y="0.5" width="{self.w-1}" height="{self.h-1}" rx="{self.rx}" fill="{BG}" stroke="{ACCENT}" stroke-opacity="0.45"/>'
             + "".join(self.parts) + "</svg>\n")
 
 
@@ -344,11 +344,105 @@ def activity():
     return c
 
 
+# ------------------------------------------------------------------ stats, repos, badges
+LANG_COLORS = ["#7dd3fc", "#a3be8c", "#ebcb8b", "#b48ead", "#d08770", "#6b778d"]
+
+
+def load_stats():
+    return json.loads((ROOT / "data" / "stats.json").read_text())
+
+
+def wrap(s, width):
+    """Wrap to at most two lines of `width` characters, with an ellipsis if cut."""
+    lines = textwrap.wrap(s, width)
+    if len(lines) > 2:
+        lines = [lines[0], textwrap.shorten(" ".join(lines[1:]), width, placeholder=" …")]
+    return lines
+
+
+def repo_card(name, label, st):
+    p = st["projects"].get(name, {"description": "", "language": "", "stars": 0, "forks": 0})
+    c = Card(490, 150, f"{label}: {p['description']}")
+    c.text(26, 46, label, "serif", 30, TEXT, "q0")
+    anim(c, "q0", FADE_UP, .6, .1)
+    for i, line in enumerate(wrap(p["description"], 62)):
+        c.text(26, 74 + i * 19, line, "sans", 13.5, MUTED, "q1")
+    anim(c, "q1", FADE_UP, .6, .3)
+    c.raw(f'<circle class="q2" cx="31" cy="124" r="5" fill="{ACCENT}"/>')
+    c.text(44, 128, p["language"] or "code", "mono", 12, TEXT, "q2")
+    c.text(464, 128, f"{p['stars']} stars · {p['forks']} forks", "mono", 12, DIM, "q2", anchor="end")
+    anim(c, "q2", FADE, .5, .55)
+    return c
+
+
+def stats_card(st):
+    c = Card(490, 210, "GitHub stats")
+    c.text(26, 46, "GitHub stats", "serif", 30, TEXT, "g")
+    anim(c, "g", FADE_UP, .6, .1)
+    cells = [("commits", "commits, last year"), ("prs", "pull requests"), ("issues", "issues"),
+             ("repos", "public repos"), ("stars", "stars"), ("followers", "followers")]
+    for i, (k, lab) in enumerate(cells):
+        x, y = 26 + (i % 3) * 158, 98 + (i // 3) * 66
+        c.raw(f'<g class="g{i}">')
+        c.text(x, y, str(st[k]), "serif", 34, ACCENT if i == 0 else TEXT)
+        c.text(x, y + 19, lab, "mono", 11, DIM)
+        c.raw("</g>")
+        anim(c, f"g{i}", FADE_UP, .5, .3 + i * .1)
+    return c
+
+
+def langs_card(st):
+    c = Card(490, 210, "Top languages in public repos")
+    c.text(26, 46, "Top languages", "serif", 30, TEXT, "l")
+    c.text(464, 44, "public repos", "mono", 11, DIM, "l", anchor="end")
+    anim(c, "l", FADE_UP, .6, .1)
+    items = list(st["languages"].items())
+    total = sum(n for _, n in items) or 1
+    top = items[:5]
+    if len(items) > 5:
+        top.append(("Other", sum(n for _, n in items[5:])))
+    c.raw('<clipPath id="bar"><rect x="26" y="68" width="438" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">')
+    c.raw(f'<rect x="26" y="68" width="438" height="10" fill="{PANEL}"/><g class="lb">')
+    x = 26
+    for (_, n), col in zip(top, LANG_COLORS):
+        w = 438 * n / total
+        c.raw(f'<rect x="{x:.2f}" y="68" width="{w:.2f}" height="10" fill="{col}"/>')
+        x += w
+    c.raw("</g></g>")
+    anim(c, "lb", "from{transform:scaleX(0)}to{transform:scaleX(1)}", .9, .3, extra="transform-origin:26px 73px")
+    for i, ((name, n), col) in enumerate(zip(top, LANG_COLORS)):
+        x, y = 26 + (i % 2) * 226, 112 + (i // 2) * 32
+        c.raw(f'<g class="l{i}"><circle cx="{x+5}" cy="{y-4}" r="5" fill="{col}"/>')
+        c.text(x + 18, y, name, "sans", 14, TEXT)
+        c.text(x + 212, y, f"{100*n/total:.1f}%", "mono", 12, MUTED, anchor="end")
+        c.raw("</g>")
+        anim(c, f"l{i}", FADE_UP, .5, .5 + i * .08)
+    return c
+
+
+def badge(label, value):
+    """Small two-part badge. Geist Mono is 0.6 em wide, so widths are exact."""
+    size, pad = 12, 12
+    lw, vw = len(label) * size * .6 + 2 * pad, len(value) * size * .6 + 2 * pad
+    c = Card(round(lw + vw), 28, f"{label}: {value}", rx=6)
+    c.raw(f'<path d="M{lw:.1f} .5H6A5.5 5.5 0 0 0 .5 6V22A5.5 5.5 0 0 0 6 27.5H{lw:.1f}Z" fill="{ACCENT}"/>')
+    c.text(pad, 18, label, "mono", size, BG)
+    c.text(round(lw + pad, 1), 18, value, "mono", size, TEXT)
+    return c
+
+
 def main():
     CARDS.mkdir(exist_ok=True)
     out = {"hero": hero(), "heatmap": heatmap(), "activity": activity()}
     for k in TILES:
         out[f"tile-{k}"] = tile(k)
+    st = load_stats()
+    out["repo-flameprint"] = repo_card("flameprint", "FLAMEPRINT", st)
+    out["repo-chronodb"] = repo_card("chronodb", "ChronoDB", st)
+    out["stats"], out["languages"] = stats_card(st), langs_card(st)
+    out["badge-followers"] = badge("Followers", str(st["followers"]))
+    out["badge-code"] = badge("Code", "GitHub")
+    out["badge-gmail"] = badge("Gmail", "mfarhannabid@gmail.com")
     for name, card in out.items():
         svg = card.render()
         (CARDS / f"{name}.svg").write_text(svg)
