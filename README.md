@@ -20,6 +20,10 @@ Shows which materials are a fire risk in a space habitat, using NASA microgravit
 
 A safe simulator in x86 assembly that shows how a buffer overflow happens and how a stack canary stops it. A two-person project for our assembly course.
 
+### [Semester 3 study guide](https://mfarhan-abid.github.io/fast-nuces-cs-semester-3/) · [source](https://github.com/mfarhan-abid/fast-nuces-cs-semester-3)
+
+A free website with my notes, code and exam practice for FAST-NUCES students: data structures, assembly, discrete structures and linear algebra.
+
 ## Skills
 
 - **Languages:** C++, Python, TypeScript, x86 Assembly
