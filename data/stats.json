@@ -19,7 +19,7 @@
  },
  "projects": {
   "chronodb": {
-   "description": "Time-travel key-value store in C++17: persistent AVL tree, Merkle integrity seals and a Dear ImGui desktop interface.",
+   "description": "Time-travel key-value store in C++17 that draws its own data structures: persistent AVL tree, Merkle-sealed history and a desktop app.",
    "language": "C++",
    "stars": 0,
    "forks": 0
