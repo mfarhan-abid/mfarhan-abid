@@ -121,7 +121,7 @@ def hero():
     c.text(48, 176, "CS Student @ FAST-NUCES Karachi", "sans", 20, ACCENT, "h2")
     anim(c, "h2", FADE_UP, .7, .6)
     rows = [
-        ("building", "FLAMEPRINT · ChronoDB · Stack Smash Lab"),
+        ("building", "ChronoDB · FLAMEPRINT · Stack Smash Lab"),
         ("hacking", "NASA Space Apps 2026 · YE Digital Hackathon"),
         ("learning", "AI engineering · cybersecurity · systems"),
         ("stack", "C++ · Python · TypeScript · x86 Assembly"),
@@ -177,8 +177,8 @@ def hero():
 # ------------------------------------------------------------------ tiles
 TILES = {
     "build": ("01", "BUILD", "things I made", [
-        ("FLAMEPRINT", "NASA fire-safety insights"),
         ("ChronoDB", "time-travel key-value store"),
+        ("FLAMEPRINT", "NASA fire-safety insights"),
         ("Stack Smash Lab", "x86 buffer-overflow simulator"),
     ], "see the repos"),
     "hack": ("02", "HACK", "where I competed", [

@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/mfarhan-abid">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=680&lines=CS+Student+%40+FAST-NUCES+Karachi;Built+FLAMEPRINT+for+NASA+Space+Apps+2026;Time-travel+key-value+store+in+C%2B%2B+(ChronoDB);x86+Assembly+%C2%B7+Python+%C2%B7+TypeScript;Learning+AI+engineering+%26+cybersecurity" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=680&lines=CS+Student+%40+FAST-NUCES+Karachi;ChronoDB:+a+time-travel+key-value+store+in+C%2B%2B;Built+FLAMEPRINT+for+NASA+Space+Apps+2026;x86+Assembly+%C2%B7+Python+%C2%B7+TypeScript;Learning+AI+engineering+%26+cybersecurity" alt="Typing intro"/>
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./cards/hero.svg" width="100%" alt="Farhan Abid: building FLAMEPRINT, ChronoDB and Stack Smash Lab; hackathons NASA Space Apps 2026 and YE Digital Hackathon; learning AI engineering and cybersecurity"/>
+  <img src="./cards/hero.svg" width="100%" alt="Farhan Abid: building ChronoDB, FLAMEPRINT and Stack Smash Lab; hackathons NASA Space Apps 2026 and YE Digital Hackathon; learning AI engineering and cybersecurity"/>
 </p>
 
 ## 🧭 Who I Am
@@ -28,8 +28,8 @@ const farhan = {
     ai: ["Groq API"],
   },
   launchedProjects: [
-    "FLAMEPRINT — fire-safety insights from NASA microgravity combustion data",
     "ChronoDB — time-travel key-value store with a persistent AVL tree",
+    "FLAMEPRINT — fire-safety insights from NASA microgravity combustion data",
     "Stack Smash Lab — x86 buffer-overflow & canary simulator",
   ],
   certifications: [
@@ -42,12 +42,33 @@ const farhan = {
 ```
 
 <p align="center">
-  <a href="https://github.com/mfarhan-abid?tab=repositories"><img src="./cards/tile-build.svg" width="32.5%" alt="BUILD: FLAMEPRINT, ChronoDB, Stack Smash Lab"/></a>
+  <a href="https://github.com/mfarhan-abid?tab=repositories"><img src="./cards/tile-build.svg" width="32.5%" alt="BUILD: ChronoDB, FLAMEPRINT, Stack Smash Lab"/></a>
   <a href="https://github.com/mfarhan-abid/flameprint"><img src="./cards/tile-hack.svg" width="32.5%" alt="HACK: NASA Space Apps 2026, YE Digital Hackathon 2026"/></a>
   <a href="https://github.com/mfarhan-abid/stack-smash-lab"><img src="./cards/tile-learn.svg" width="32.5%" alt="LEARN: FAST-NUCES CS, AI engineering, cybersecurity"/></a>
 </p>
 
 ## 🚀 Featured Projects
+
+### ⏳ ChronoDB
+
+A time-travel key-value store in C++17 that never overwrites anything. Read any past version, see who changed a value, and watch the tree share its nodes between versions. A team project for our Data Structures course.
+
+<a href="https://github.com/mfarhan-abid/chronodb">
+  <img src="https://raw.githubusercontent.com/mfarhan-abid/chronodb/main/docs/images/demo.gif" width="100%" alt="ChronoDB inserting a key step by step, then catching a forged version"/>
+</a>
+
+<a href="https://github.com/mfarhan-abid/chronodb">
+  <img src="./cards/repo-chronodb.svg" alt="ChronoDB repo card"/>
+</a>
+
+| Layer | Technology |
+|---|---|
+| Language | C++17 (no third-party libraries in the core) |
+| Data structures | Persistent AVL tree with path copying, hash table, Merkle seals |
+| GUI | Dear ImGui, GLFW, OpenGL |
+| Build & tests | CMake, Ninja, CTest |
+
+[![Code](./cards/badge-code.svg)](https://github.com/mfarhan-abid/chronodb)
 
 ### 🔥 FLAMEPRINT
 
@@ -66,23 +87,6 @@ Fire-safety insights for space habitats from NASA microgravity combustion data, 
 | Infra | Docker Compose, Render |
 
 [![Code](./cards/badge-code.svg)](https://github.com/mfarhan-abid/flameprint)
-
-### ⏳ ChronoDB
-
-A time-travel key-value store in C++17: every change is a new immutable version, shared through a persistent AVL tree.
-
-<a href="https://github.com/mfarhan-abid/chronodb">
-  <img src="./cards/repo-chronodb.svg" alt="ChronoDB repo card"/>
-</a>
-
-| Layer | Technology |
-|---|---|
-| Language | C++17 (no third-party libraries in the core) |
-| Data structures | Persistent AVL tree with path copying, hash table, Merkle seals |
-| GUI | Dear ImGui, GLFW, OpenGL |
-| Build & tests | CMake, Ninja, CTest |
-
-[![Code](./cards/badge-code.svg)](https://github.com/mfarhan-abid/chronodb)
 
 ## 🛠️ Tech Stack
 
