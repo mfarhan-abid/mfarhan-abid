@@ -1,15 +1,15 @@
 {
  "followers": 0,
  "stars": 0,
- "commits": 56,
+ "commits": 70,
  "prs": 0,
  "issues": 51,
  "repos": 5,
  "languages": {
+  "C++": 682259,
   "TypeScript": 486552,
-  "C++": 447927,
-  "Python": 157557,
-  "HTML": 100571,
+  "HTML": 314771,
+  "Python": 164090,
   "Assembly": 40721,
   "CSS": 21241,
   "CMake": 4616,
@@ -25,7 +25,7 @@
    "forks": 0
   },
   "fast-nuces-cs-semester-3": {
-   "description": "FAST-NUCES BS CS semester 3 study material: DSA in C++, COAL (x86 assembly), Discrete Structures and Linear Algebra notes, code and practice.",
+   "description": "FAST-NUCES Karachi BSCS semester 3 study guide: DSA in C++, COAL (x86 assembly), Discrete Structures and Linear Algebra notes, code, exam focus and practice.",
    "language": "HTML",
    "stars": 0,
    "forks": 0
